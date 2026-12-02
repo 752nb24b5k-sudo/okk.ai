@@ -1,0 +1,54 @@
+---
+layout: default
+---
+<div class="app-shell">
+  <header class="topbar">
+    <span class="brand" aria-label="okk.ai">okk.ai</span>
+    <details class="navigation" id="navigation">
+      <summary aria-label="Mở menu điều hướng"><span>Menu</span><span class="menu-icon" aria-hidden="true"><i></i><i></i></span></summary>
+      <nav class="menu-panel" aria-label="Điều hướng và công cụ">
+        <div class="menu-heading"><span>KHÔNG GIAN VIẾT</span><span>OKK.AI / .MD</span></div>
+        <div class="menu-section">
+          <p class="menu-label">HIỂN THỊ</p>
+          <div class="view-options" role="group" aria-label="Chế độ hiển thị">
+            <button class="selected" type="button" data-tab="editor" aria-pressed="true"><span>Soạn thảo</span><span aria-hidden="true">01</span></button>
+            <button type="button" data-tab="preview" aria-pressed="false"><span>Xem trước</span><span aria-hidden="true">02</span></button>
+          </div>
+        </div>
+        <div class="menu-section">
+          <p class="menu-label">ĐỊNH DẠNG</p>
+          <div class="format-grid" aria-label="Định dạng Markdown">
+            <button type="button" data-before="## " aria-label="Tiêu đề"><span>H₂</span> Tiêu đề</button>
+            <button type="button" data-before="**" data-after="**" aria-label="In đậm"><strong>B</strong> In đậm</button>
+            <button type="button" data-before="*" data-after="*" aria-label="In nghiêng"><i>I</i> In nghiêng</button>
+            <button type="button" data-before="- " aria-label="Danh sách"><span>≡</span> Danh sách</button>
+            <button type="button" data-before="&gt; " aria-label="Trích dẫn"><span>&gt;</span> Trích dẫn</button>
+            <button type="button" data-before="[" data-after="](https://)" aria-label="Liên kết"><span>↗</span> Liên kết</button>
+          </div>
+        </div>
+        <div class="menu-section"><button class="download-button" type="button" data-download><span>Tải xuống Markdown</span><span aria-hidden="true">↓</span></button></div>
+        <div class="menu-footer"><span><span id="word-count">0</span> từ · <span id="character-count">0</span> ký tự</span><p>Bản nháp không tự lưu. Hãy tải tệp trước khi rời trang.</p></div>
+      </nav>
+    </details>
+  </header>
+  <main class="workspace" aria-label="Không gian viết">
+    <section class="editor-pane" data-pane="editor" aria-label="Soạn thảo">
+      <label class="sr-only" for="markdown-input">Nội dung Markdown</label>
+      <textarea id="markdown-input" spellcheck="false"># Một ý tưởng nhỏ,
+# một khởi đầu lớn.
+
+Chào mừng bạn đến với **okk.ai** — một không gian nhỏ dành cho những điều đáng viết.
+
+## Hãy bắt đầu từ đây
+
+Viết bằng Markdown, xem trước mọi thay đổi và tải về bản viết của bạn.
+
+- Viết theo cách của bạn
+- Xem trước trong thời gian thực
+- Tải tài liệu dưới dạng Markdown
+
+&gt; Những ý tưởng tuyệt vời luôn bắt đầu bằng một dòng chữ.</textarea>
+    </section>
+    <section class="preview-pane" data-pane="preview" aria-label="Xem trước" tabindex="0"><div class="markdown" id="preview"></div></section>
+  </main>
+</div>

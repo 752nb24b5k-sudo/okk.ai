@@ -7,6 +7,12 @@
 /.next/
 /out/
 
+# Jekyll
+/_site/
+/.jekyll-cache/
+/.bundle/
+/vendor/bundle/
+
 # production
 /build
 
