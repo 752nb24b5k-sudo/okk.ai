@@ -274,9 +274,9 @@ body, .app-shell { background: #000; color: #fff; font-family: ui-monospace, SFM
 .publish-button, .secondary-button { border: 1px solid #fff; border-radius: 0; background: #000; color: #fff; }
 .publish-button:hover, .secondary-button:hover { background: #fff; color: #000; }
 .format-divider { background: #fff; }
-.app-shell .editor-pane textarea { color: #fff; font-family: inherit; font-size: 16px; }
+.app-shell .editor-pane textarea { flex: none; width: 100%; min-height: 0; height: auto; aspect-ratio: 6 / 9; resize: none; background: #151515; color: #ededed; font-family: inherit; font-size: 16px; }
 .editor-pane textarea:focus-visible { outline: 2px solid #fff; outline-offset: -3px; }
-.theme-dark { background: #000; color: #fff; }
+.theme-dark { background: #151515; color: #ededed; }
 .markdown li::marker, .markdown a { color: inherit; }
 .markdown blockquote { border-color: currentColor; }
 .markdown pre { border: 1px solid currentColor; border-radius: 0; }
