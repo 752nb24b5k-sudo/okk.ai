@@ -44,7 +44,7 @@ import { marked } from '../vendor/marked.esm.js'
     const url = URL.createObjectURL(new Blob([input.value], { type: 'text/markdown;charset=utf-8' }))
     const link = document.createElement('a')
     link.href = url
-    link.download = 'jotbird-document.md'
+    link.download = 'okk-ai-document.md'
     link.click()
     setTimeout(() => URL.revokeObjectURL(url), 1000)
     navigation.open = false
