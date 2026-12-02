@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description: 'Một không gian nhỏ để viết, xem trước và chia sẻ tài liệu Markdown.',
   manifest: '/manifest.webmanifest',
 }
-export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#111916' }
+export const viewport: Viewport = { width: 'device-width', initialScale: 1, maximumScale: 1, themeColor: '#000000' }
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return <html lang="vi"><body>{children}</body></html>
 }
