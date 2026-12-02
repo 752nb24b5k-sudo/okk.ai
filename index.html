@@ -1,0 +1,39 @@
+---
+layout: default
+---
+<div class="app-shell">
+  <header class="topbar">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Jotbird - trang chủ"><span class="brand-mark" aria-hidden="true">J</span><span>jotbird<span class="brand-dot">.</span></span></a>
+    <button class="download-button" type="button" data-download>Tải .md <span aria-hidden="true">↓</span></button>
+  </header>
+  <main class="workspace">
+    <div class="intro"><div><div class="eyebrow"><span class="status-dot"></span> KHÔNG GIAN VIẾT CỦA BẠN</div><h1>Viết điều bạn nghĩ<span>.</span></h1><p>Một nơi yên tĩnh cho những ý tưởng của bạn.</p></div><div class="intro-note">MỌI CÂU CHUYỆN ĐỀU ĐÁNG ĐƯỢC GHI LẠI</div></div>
+    <div class="editor-card">
+      <div class="card-top"><div class="file-name"><span class="file-icon" aria-hidden="true">M</span><div><strong>Tài liệu mới</strong><small>Không gian cá nhân</small></div></div><span class="file-type">MARKDOWN / .MD</span></div>
+      <div class="pane-tabs"><div class="mobile-tabs" role="group" aria-label="Chế độ hiển thị"><button class="selected" type="button" data-tab="editor" aria-pressed="true">&lt;/&gt; Soạn thảo</button><button type="button" data-tab="preview" aria-pressed="false">◉ Xem trước</button></div><div class="desktop-tabs"><span>&lt;/&gt; SOẠN THẢO</span><span>◉ XEM TRƯỚC</span></div><span class="live"><span class="status-dot"></span> Trực tiếp</span></div>
+      <div class="panes">
+        <section class="editor-pane" data-pane="editor" aria-label="Soạn thảo">
+          <div class="format-bar" aria-label="Định dạng Markdown"><button type="button" data-before="## " aria-label="Tiêu đề">H₂</button><button type="button" data-before="**" data-after="**" aria-label="In đậm"><strong>B</strong></button><button type="button" data-before="*" data-after="*" aria-label="In nghiêng"><i>I</i></button><span class="format-divider"></span><button type="button" data-before="- " aria-label="Danh sách">≡</button><button type="button" data-before="&gt; " aria-label="Trích dẫn">&gt;</button><button type="button" data-before="[" data-after="](https://)" aria-label="Liên kết">↗</button><span class="format-hint">MARKDOWN</span></div>
+          <label class="sr-only" for="markdown-input">Nội dung Markdown</label><textarea id="markdown-input" spellcheck="false"># Một ý tưởng nhỏ,
+# một khởi đầu lớn.
+
+Chào mừng bạn đến với **Jotbird** — một không gian nhỏ dành cho những điều đáng viết.
+
+## Hãy bắt đầu từ đây
+
+Viết bằng Markdown, xem trước mọi thay đổi và tải về bản viết của bạn.
+
+- Viết theo cách của bạn
+- Xem trước trong thời gian thực
+- Tải tài liệu dưới dạng Markdown
+
+&gt; Những ý tưởng tuyệt vời luôn bắt đầu bằng một dòng chữ.</textarea>
+        </section>
+        <section class="preview-pane" data-pane="preview" aria-label="Xem trước"><div class="markdown" id="preview"></div></section>
+      </div>
+      <div class="card-bottom"><span><span class="status-dot"></span> Bản nháp trên trình duyệt</span><span><span id="word-count">0</span> từ <span class="bottom-separator">·</span> <span id="character-count">0</span> ký tự</span></div>
+    </div>
+    <div class="workspace-footer"><span>Nội dung không tự lưu. Hãy tải tệp trước khi rời trang.</span><span>Viết. Xem trước. Lưu lại.</span></div>
+  </main>
+  <footer class="site-footer"><span>© {{ 'now' | date: '%Y' }} Jotbird</span><span>Được làm cho những ý tưởng hay</span></footer>
+</div>

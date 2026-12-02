@@ -1,0 +1,7 @@
+title: Jotbird
+description: Một không gian yên tĩnh để viết và xem trước Markdown.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle
