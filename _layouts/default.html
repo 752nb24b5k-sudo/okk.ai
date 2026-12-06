@@ -12,6 +12,10 @@
   <script defer src="{{ '/assets/vendor/purify.min.js' | relative_url }}"></script>
   <script type="module" src="{{ '/assets/js/editor.js' | relative_url }}"></script>
   <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>{{ content }}</body>
 </html>
